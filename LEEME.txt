@@ -1,0 +1,20 @@
+FARMACIA CARIBEÑA - PROYECTO FINAL
+Ambiente Web Cliente/Servidor - Mauricio Armando Rojas Alvarado
+
+Cómo ejecutarlo en XAMPP
+1. Copiar la carpeta farmacia_caribena dentro de C:\xampp\htdocs
+2. Iniciar Apache y MySQL desde el panel de XAMPP.
+3. Abrir http://localhost/phpmyadmin, ir a "Importar" y cargar
+   database/farmacia_caribena.sql (crea la base farmacia_caribena).
+4. Abrir http://localhost/farmacia_caribena
+
+Usuarios de prueba
+Administrador: admin@farmaciacaribena.com      / Admin2026!
+Empleado:      empleado@farmaciacaribena.com   / Empleado2026!
+Cliente:       cliente@correo.com              / Cliente2026!
+
+Configuración
+La conexión y demás ajustes están en includes/config.php
+(usuario root sin contraseña, como viene XAMPP).
+Las fotos de productos se guardan en img/productos y los registros
+de actividad y errores en la carpeta logs.
